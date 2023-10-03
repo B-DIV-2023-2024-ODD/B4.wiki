@@ -1,3 +1,3 @@
 table
-|sl no||questions||answers|
-|-----||---------||-------|
+|sl no|questions|answers|
+|-----|---------|-------|
